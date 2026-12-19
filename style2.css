@@ -273,10 +273,11 @@ header h1{
     border: 2px solid #4B3027;
     border-radius: 5px;
     color: #4B3027;
-    padding: 10px;
-    margin: 80px;
+    padding: 20px;
+    margin: 80px auto;
     transition: 0.5s ease;
-    width: 100%;
+    width: auto;
+    
 
 }
 .about-details:hover{
